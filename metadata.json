@@ -1,0 +1,6 @@
+{
+  "name": "Emergex Architectural Lighting",
+  "description": "Premium website for Emergex Architectural Lighting design and luxury illumination planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
